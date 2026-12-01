@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAtKst": "2026-11-30T22:21:03.181206+09:00",
+  "generatedAtKst": "2026-12-01T13:08:49.839245+09:00",
   "strategy": "EVIDENCE_WEIGHTED_GLOBAL_TREND_MOMENTUM",
   "monitoringCadence": "GitHub Actions every 15 minutes; Android WorkManager polls every 15 minutes",
   "universe": {
-    "shortlistCount": 423,
+    "shortlistCount": 425,
     "krEtfShortlistCount": 34,
-    "dailyMetricsCount": 388,
-    "dailyCandidateCount": 33,
-    "krEtfDailyCandidateCount": 26,
-    "strictDailyCandidateCount": 7,
+    "dailyMetricsCount": 394,
+    "dailyCandidateCount": 36,
+    "krEtfDailyCandidateCount": 27,
+    "strictDailyCandidateCount": 9,
     "krEtfSignalEligibleCount": 0,
-    "intradayEvaluatedCount": 33,
-    "krEtfIntradayEvaluatedCount": 26,
+    "intradayEvaluatedCount": 36,
+    "krEtfIntradayEvaluatedCount": 27,
     "signalCount": 4,
     "scannerSignalCount": 0,
     "chatgptSignalCount": 4,
@@ -23,8 +23,8 @@
   "marketRegime": {
     "panic": true,
     "riskOff": true,
-    "equityBelow200Count": 3,
-    "realizedVolatility20Annualized": 0.4776,
+    "equityBelow200Count": 2,
+    "realizedVolatility20Annualized": 0.4669,
     "reason": "광의 지수 다수가 200일선 아래이고 변동성이 높아 신규 위험자산 롱 차단"
   },
   "signals": [
@@ -155,143 +155,143 @@
   ],
   "topEvaluated": [
     {
-      "ticker": "458730.KS",
-      "name": "TIGER 미국배당다우존스",
-      "dailyScore": 3.0,
-      "relativeStrengthPercentile": 0.92,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": false,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.2,
-        "ema20": 15013.298973,
-        "ema50": 15016.249457,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/CHOCH_DOWN/NONE",
-        "ict": {
-          "bias": "NEUTRAL",
-          "structure": "BULLISH_HH_HL",
-          "event": "CHOCH_DOWN",
-          "liquidity": "NONE",
-          "fvg": "BEARISH 14945.0000~14975.0000",
-          "score": -1
-        },
-        "fresh": false,
-        "ageMinutes": 442.5
-      }
-    },
-    {
       "ticker": "114800.KS",
       "name": "KODEX 인버스",
       "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.8,
+      "relativeStrengthPercentile": 0.5769230769230769,
       "dailySignalEligible": false,
       "trigger": {
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.0,
+        "volumeRatio": 0.206,
         "volumeThreshold": 1.2,
-        "ema20": 1294.034376,
-        "ema50": 1325.330624,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/BOS_DOWN/NONE",
+        "ema20": 1244.955808,
+        "ema50": 1283.495722,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.21x/1.20x; ICT=BEARISH/NONE/NONE",
         "ict": {
           "bias": "BEARISH",
-          "structure": "RANGE",
-          "event": "BOS_DOWN",
+          "structure": "BEARISH_LH_LL",
+          "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 1269.0000~1282.0000",
+          "fvg": "BEARISH 1227.0000~1231.0000",
           "score": -3
         },
-        "fresh": false,
-        "ageMinutes": 442.5
+        "fresh": true,
+        "ageMinutes": 24.8
       }
     },
     {
       "ticker": "102970.KS",
       "name": "KODEX 증권",
       "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.32,
+      "relativeStrengthPercentile": 0.3076923076923077,
       "dailySignalEligible": false,
       "trigger": {
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.0,
+        "volumeRatio": 0.083,
         "volumeThreshold": 1.2,
-        "ema20": 15591.063054,
-        "ema50": 15029.518454,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/CHOCH_UP/NONE",
-        "ict": {
-          "bias": "NEUTRAL",
-          "structure": "BEARISH_LH_LL",
-          "event": "CHOCH_UP",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 15670.0000~15785.0000",
-          "score": 1
-        },
-        "fresh": false,
-        "ageMinutes": 442.5
-      }
-    },
-    {
-      "ticker": "232080.KS",
-      "name": "TIGER 코스닥150",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.16,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": true,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.2,
-        "ema20": 12489.845393,
-        "ema50": 12182.404625,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ema20": 15856.735522,
+        "ema50": 15442.258772,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.08x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
           "bias": "NEUTRAL",
           "structure": "RANGE",
           "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BULLISH 12520.0000~12530.0000",
+          "fvg": "BULLISH 15915.0000~15925.0000",
           "score": 1
         },
-        "fresh": false,
-        "ageMinutes": 442.5
+        "fresh": true,
+        "ageMinutes": 24.8
       }
     },
     {
       "ticker": "229200.KS",
       "name": "KODEX 코스닥150",
       "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.2,
+      "relativeStrengthPercentile": 0.15384615384615385,
       "dailySignalEligible": false,
       "trigger": {
         "ready": false,
-        "breakout": true,
+        "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.0,
+        "volumeRatio": 0.261,
         "volumeThreshold": 1.2,
-        "ema20": 12245.540006,
-        "ema50": 11944.648365,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.20x; ICT=BULLISH/BOS_UP/NONE",
+        "ema20": 12375.37564,
+        "ema50": 12155.043486,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.26x/1.20x; ICT=BEARISH/NONE/NONE",
         "ict": {
-          "bias": "BULLISH",
-          "structure": "RANGE",
-          "event": "BOS_UP",
+          "bias": "BEARISH",
+          "structure": "BEARISH_LH_LL",
+          "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BULLISH 12365.0000~12370.0000",
-          "score": 3
+          "fvg": "BEARISH 12400.0000~12430.0000",
+          "score": -3
         },
-        "fresh": false,
-        "ageMinutes": 442.5
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "232080.KS",
+      "name": "TIGER 코스닥150",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.11538461538461539,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.215,
+        "volumeThreshold": 1.2,
+        "ema20": 12615.738407,
+        "ema50": 12393.607665,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.22x/1.20x; ICT=BEARISH/NONE/NONE",
+        "ict": {
+          "bias": "BEARISH",
+          "structure": "BEARISH_LH_LL",
+          "event": "NONE",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 12640.0000~12665.0000",
+          "score": -3
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "091170.KS",
+      "name": "KODEX 은행",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.9230769230769231,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.058,
+        "volumeThreshold": 1.2,
+        "ema20": 14285.336228,
+        "ema50": 14226.071403,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.06x/1.20x; ICT=BEARISH/NONE/NONE",
+        "ict": {
+          "bias": "BEARISH",
+          "structure": "BEARISH_LH_LL",
+          "event": "NONE",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 14395.0000~14435.0000",
+          "score": -3
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
       }
     },
     {
@@ -302,253 +302,505 @@
       "dailySignalEligible": false,
       "trigger": {
         "ready": false,
-        "breakout": true,
+        "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.0,
+        "volumeRatio": 0.128,
         "volumeThreshold": 1.2,
-        "ema20": 4821.102707,
-        "ema50": 4602.86488,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ema20": 4921.320275,
+        "ema50": 4758.994515,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.13x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
           "bias": "NEUTRAL",
           "structure": "RANGE",
           "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BULLISH 4840.0000~4850.0000",
-          "score": 1
+          "fvg": "BEARISH 4940.0000~4960.0000",
+          "score": -1
         },
-        "fresh": false,
-        "ageMinutes": 442.5
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "458730.KS",
+      "name": "TIGER 미국배당다우존스",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.8461538461538461,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.442,
+        "volumeThreshold": 1.2,
+        "ema20": 14862.332781,
+        "ema50": 14928.062214,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.44x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ict": {
+          "bias": "NEUTRAL",
+          "structure": "RANGE",
+          "event": "NONE",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 14800.0000~14805.0000",
+          "score": -1
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
       }
     },
     {
       "ticker": "449450.KS",
       "name": "PLUS K방산",
       "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.08,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": true,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.2,
-        "ema20": 33237.739832,
-        "ema50": 32609.876826,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.20x; ICT=BULLISH/BOS_UP/NONE",
-        "ict": {
-          "bias": "BULLISH",
-          "structure": "BULLISH_HH_HL",
-          "event": "BOS_UP",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 33445.0000~33600.0000",
-          "score": 5
-        },
-        "fresh": false,
-        "ageMinutes": 442.5
-      }
-    },
-    {
-      "ticker": "117700.KS",
-      "name": "KODEX 건설",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.76,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": true,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.2,
-        "ema20": 5469.56145,
-        "ema50": 5382.150345,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.20x; ICT=BULLISH/BOS_UP/NONE",
-        "ict": {
-          "bias": "BULLISH",
-          "structure": "RANGE",
-          "event": "BOS_UP",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 5495.0000~5530.0000",
-          "score": 3
-        },
-        "fresh": false,
-        "ageMinutes": 442.5
-      }
-    },
-    {
-      "ticker": "466920.KS",
-      "name": "SOL 조선TOP3플러스",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.04,
+      "relativeStrengthPercentile": 0.07692307692307693,
       "dailySignalEligible": false,
       "trigger": {
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.0,
+        "volumeRatio": 0.227,
         "volumeThreshold": 1.2,
-        "ema20": 17423.763909,
-        "ema50": 17169.694943,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ema20": 34491.994205,
+        "ema50": 33613.689448,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.23x/1.20x; ICT=NEUTRAL/NONE/BUY_SIDE_SWEEP",
         "ict": {
           "bias": "NEUTRAL",
-          "structure": "RANGE",
+          "structure": "BULLISH_HH_HL",
           "event": "NONE",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 17455.0000~17485.0000",
+          "liquidity": "BUY_SIDE_SWEEP",
+          "fvg": "BULLISH 34860.0000~34895.0000",
           "score": 1
         },
-        "fresh": false,
-        "ageMinutes": 442.5
-      }
-    },
-    {
-      "ticker": "360750.KS",
-      "name": "TIGER 미국S&P500",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.56,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": false,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.2,
-        "ema20": 24251.249406,
-        "ema50": 24225.50351,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/BOS_DOWN/NONE",
-        "ict": {
-          "bias": "BEARISH",
-          "structure": "BEARISH_LH_LL",
-          "event": "BOS_DOWN",
-          "liquidity": "NONE",
-          "fvg": "BEARISH 24185.0000~24200.0000",
-          "score": -5
-        },
-        "fresh": false,
-        "ageMinutes": 442.5
+        "fresh": true,
+        "ageMinutes": 24.8
       }
     },
     {
       "ticker": "379800.KS",
       "name": "KODEX 미국S&P500",
       "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.52,
+      "relativeStrengthPercentile": 0.5384615384615384,
       "dailySignalEligible": false,
       "trigger": {
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.0,
+        "volumeRatio": 0.135,
         "volumeThreshold": 1.2,
-        "ema20": 21984.308366,
-        "ema50": 21961.184572,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/BOS_DOWN/NONE",
+        "ema20": 21924.065242,
+        "ema50": 21936.060765,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.14x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
-          "bias": "BEARISH",
-          "structure": "BEARISH_LH_LL",
-          "event": "BOS_DOWN",
-          "liquidity": "NONE",
-          "fvg": "BEARISH 21915.0000~21935.0000",
-          "score": -5
-        },
-        "fresh": false,
-        "ageMinutes": 442.5
-      }
-    },
-    {
-      "ticker": "305720.KS",
-      "name": "KODEX 2차전지산업",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.24,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": true,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.2,
-        "ema20": 12553.124616,
-        "ema50": 12347.755781,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.20x; ICT=BULLISH/BOS_UP/NONE",
-        "ict": {
-          "bias": "BULLISH",
-          "structure": "BULLISH_HH_HL",
-          "event": "BOS_UP",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 12645.0000~12665.0000",
-          "score": 5
-        },
-        "fresh": false,
-        "ageMinutes": 442.5
-      }
-    },
-    {
-      "ticker": "133690.KS",
-      "name": "TIGER 미국나스닥100",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.44,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": false,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.2,
-        "ema20": 158889.555596,
-        "ema50": 158323.239649,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/NONE/NONE",
-        "ict": {
-          "bias": "BEARISH",
-          "structure": "BEARISH_LH_LL",
+          "bias": "NEUTRAL",
+          "structure": "RANGE",
           "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 159050.0000~159170.0000",
-          "score": -3
+          "fvg": "BEARISH 21910.0000~21935.0000",
+          "score": -1
         },
-        "fresh": false,
-        "ageMinutes": 442.5
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "360750.KS",
+      "name": "TIGER 미국S&P500",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.5,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.344,
+        "volumeThreshold": 1.2,
+        "ema20": 24183.593184,
+        "ema50": 24197.028203,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.34x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ict": {
+          "bias": "NEUTRAL",
+          "structure": "RANGE",
+          "event": "NONE",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 24170.0000~24175.0000",
+          "score": -1
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "251340.KS",
+      "name": "KODEX 코스닥150선물인버스",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.9615384615384616,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.166,
+        "volumeThreshold": 1.2,
+        "ema20": 2551.731558,
+        "ema50": 2605.595842,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.17x/1.20x; ICT=BULLISH/BOS_UP/NONE",
+        "ict": {
+          "bias": "BULLISH",
+          "structure": "RANGE",
+          "event": "BOS_UP",
+          "liquidity": "NONE",
+          "fvg": "BULLISH 2540.0000~2545.0000",
+          "score": 3
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
       }
     },
     {
       "ticker": "379810.KS",
       "name": "KODEX 미국나스닥100",
       "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.48,
+      "relativeStrengthPercentile": 0.4230769230769231,
       "dailySignalEligible": false,
       "trigger": {
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.0,
+        "volumeRatio": 0.097,
         "volumeThreshold": 1.2,
-        "ema20": 23735.812201,
-        "ema50": 23651.591745,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/NONE/NONE",
+        "ema20": 23747.100391,
+        "ema50": 23692.429175,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.10x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
-          "bias": "BEARISH",
-          "structure": "BEARISH_LH_LL",
+          "bias": "NEUTRAL",
+          "structure": "BULLISH_HH_HL",
           "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 23760.0000~23780.0000",
-          "score": -3
+          "fvg": "BEARISH 23790.0000~23810.0000",
+          "score": 1
         },
-        "fresh": false,
-        "ageMinutes": 442.5
+        "fresh": true,
+        "ageMinutes": 24.8
       }
     },
     {
-      "ticker": "251340.KS",
-      "name": "KODEX 코스닥150선물인버스",
+      "ticker": "466920.KS",
+      "name": "SOL 조선TOP3플러스",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.038461538461538464,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.09,
+        "volumeThreshold": 1.2,
+        "ema20": 18104.806204,
+        "ema50": 17680.798217,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.09x/1.20x; ICT=BULLISH/NONE/NONE",
+        "ict": {
+          "bias": "BULLISH",
+          "structure": "BULLISH_HH_HL",
+          "event": "NONE",
+          "liquidity": "NONE",
+          "fvg": "BULLISH 18215.0000~18225.0000",
+          "score": 3
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "133690.KS",
+      "name": "TIGER 미국나스닥100",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.34615384615384615,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.056,
+        "volumeThreshold": 1.2,
+        "ema20": 158940.10886,
+        "ema50": 158584.324239,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.06x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ict": {
+          "bias": "NEUTRAL",
+          "structure": "BULLISH_HH_HL",
+          "event": "NONE",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 159185.0000~159375.0000",
+          "score": 1
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "117700.KS",
+      "name": "KODEX 건설",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.7307692307692307,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.123,
+        "volumeThreshold": 1.2,
+        "ema20": 5580.202919,
+        "ema50": 5486.035034,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.12x/1.20x; ICT=NEUTRAL/BOS_DOWN/NONE",
+        "ict": {
+          "bias": "NEUTRAL",
+          "structure": "RANGE",
+          "event": "BOS_DOWN",
+          "liquidity": "NONE",
+          "fvg": "BULLISH 5595.0000~5605.0000",
+          "score": -1
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "305720.KS",
+      "name": "KODEX 2차전지산업",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.19230769230769232,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.138,
+        "volumeThreshold": 1.2,
+        "ema20": 12732.989915,
+        "ema50": 12546.174439,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.14x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ict": {
+          "bias": "NEUTRAL",
+          "structure": "BULLISH_HH_HL",
+          "event": "NONE",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 12785.0000~12790.0000",
+          "score": 1
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "364980.KS",
+      "name": "TIGER 2차전지TOP10",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.2692307692307692,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.052,
+        "volumeThreshold": 1.2,
+        "ema20": 8765.332456,
+        "ema50": 8649.242527,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.05x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ict": {
+          "bias": "NEUTRAL",
+          "structure": "BULLISH_HH_HL",
+          "event": "NONE",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 8795.0000~8800.0000",
+          "score": 1
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "102110.KS",
+      "name": "TIGER 200",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.6923076923076923,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.305,
+        "volumeThreshold": 1.2,
+        "ema20": 83061.467422,
+        "ema50": 80828.996328,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.30x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ict": {
+          "bias": "NEUTRAL",
+          "structure": "BULLISH_HH_HL",
+          "event": "NONE",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 84140.0000~84255.0000",
+          "score": 1
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "278530.KS",
+      "name": "KODEX 200TR",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.6538461538461539,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.174,
+        "volumeThreshold": 1.2,
+        "ema20": 30225.519248,
+        "ema50": 29409.571576,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.17x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ict": {
+          "bias": "NEUTRAL",
+          "structure": "BULLISH_HH_HL",
+          "event": "NONE",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 30610.0000~30660.0000",
+          "score": 1
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "069500.KS",
+      "name": "KODEX 200",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.6153846153846154,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.578,
+        "volumeThreshold": 1.2,
+        "ema20": 83310.206555,
+        "ema50": 81069.569685,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.58x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ict": {
+          "bias": "NEUTRAL",
+          "structure": "BULLISH_HH_HL",
+          "event": "NONE",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 84400.0000~84505.0000",
+          "score": 1
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "102780.KS",
+      "name": "KODEX 삼성그룹",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.8846153846153846,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.204,
+        "volumeThreshold": 1.2,
+        "ema20": 21028.44412,
+        "ema50": 20470.490926,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.20x/1.20x; ICT=BULLISH/NONE/NONE",
+        "ict": {
+          "bias": "BULLISH",
+          "structure": "BULLISH_HH_HL",
+          "event": "NONE",
+          "liquidity": "NONE",
+          "fvg": "BULLISH 21245.0000~21255.0000",
+          "score": 3
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "091230.KS",
+      "name": "TIGER 반도체",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.8076923076923077,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.113,
+        "volumeThreshold": 1.2,
+        "ema20": 100531.544952,
+        "ema50": 97388.664102,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.11x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ict": {
+          "bias": "NEUTRAL",
+          "structure": "BULLISH_HH_HL",
+          "event": "NONE",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 102012.0000~102165.0000",
+          "score": 1
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "091160.KS",
+      "name": "KODEX 반도체",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.7692307692307693,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.198,
+        "volumeThreshold": 1.2,
+        "ema20": 95400.884669,
+        "ema50": 92428.898766,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.20x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ict": {
+          "bias": "NEUTRAL",
+          "structure": "BULLISH_HH_HL",
+          "event": "NONE",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 96800.0000~96945.0000",
+          "score": 1
+        },
+        "fresh": true,
+        "ageMinutes": 24.8
+      }
+    },
+    {
+      "ticker": "139260.KS",
+      "name": "TIGER 200 IT",
       "dailyScore": 0.0,
       "relativeStrengthPercentile": 1.0,
       "dailySignalEligible": false,
@@ -556,337 +808,113 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.0,
+        "volumeRatio": 0.527,
         "volumeThreshold": 1.2,
-        "ema20": 2580.435516,
-        "ema50": 2656.411157,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ema20": 102033.36824,
+        "ema50": 98438.164413,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.53x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
           "bias": "NEUTRAL",
           "structure": "RANGE",
           "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 2630.0000~2635.0000",
+          "fvg": "BEARISH 103815.0000~103825.0000",
           "score": -1
         },
-        "fresh": false,
-        "ageMinutes": 442.5
-      }
-    },
-    {
-      "ticker": "364980.KS",
-      "name": "TIGER 2차전지TOP10",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.28,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": true,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.2,
-        "ema20": 8650.516062,
-        "ema50": 8525.40418,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.20x; ICT=BULLISH/BOS_UP/NONE",
-        "ict": {
-          "bias": "BULLISH",
-          "structure": "BULLISH_HH_HL",
-          "event": "BOS_UP",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 8710.0000~8750.0000",
-          "score": 5
-        },
-        "fresh": false,
-        "ageMinutes": 442.5
-      }
-    },
-    {
-      "ticker": "069500.KS",
-      "name": "KODEX 200",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.6,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": true,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.2,
-        "ema20": 80324.951704,
-        "ema50": 78613.82802,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.20x; ICT=BULLISH/BOS_UP/NONE",
-        "ict": {
-          "bias": "BULLISH",
-          "structure": "BULLISH_HH_HL",
-          "event": "BOS_UP",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 81005.0000~81665.0000",
-          "score": 5
-        },
-        "fresh": false,
-        "ageMinutes": 442.5
-      }
-    },
-    {
-      "ticker": "102110.KS",
-      "name": "TIGER 200",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.68,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": true,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.2,
-        "ema20": 80098.610983,
-        "ema50": 78385.755701,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.20x; ICT=BULLISH/BOS_UP/NONE",
-        "ict": {
-          "bias": "BULLISH",
-          "structure": "BULLISH_HH_HL",
-          "event": "BOS_UP",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 80765.0000~81505.0000",
-          "score": 5
-        },
-        "fresh": false,
-        "ageMinutes": 442.5
-      }
-    },
-    {
-      "ticker": "278530.KS",
-      "name": "KODEX 200TR",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.64,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": true,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.2,
-        "ema20": 29133.094616,
-        "ema50": 28513.351861,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.20x; ICT=BULLISH/BOS_UP/NONE",
-        "ict": {
-          "bias": "BULLISH",
-          "structure": "BULLISH_HH_HL",
-          "event": "BOS_UP",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 29370.0000~29610.0000",
-          "score": 5
-        },
-        "fresh": false,
-        "ageMinutes": 442.5
-      }
-    },
-    {
-      "ticker": "091230.KS",
-      "name": "TIGER 반도체",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.84,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": true,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.2,
-        "ema20": 96733.384286,
-        "ema50": 94089.539372,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.20x; ICT=BULLISH/BOS_UP/NONE",
-        "ict": {
-          "bias": "BULLISH",
-          "structure": "BULLISH_HH_HL",
-          "event": "BOS_UP",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 98000.0000~98500.0000",
-          "score": 5
-        },
-        "fresh": false,
-        "ageMinutes": 442.5
-      }
-    },
-    {
-      "ticker": "102780.KS",
-      "name": "KODEX 삼성그룹",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.88,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": true,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.2,
-        "ema20": 20300.444323,
-        "ema50": 19856.657017,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.20x; ICT=BULLISH/BOS_UP/NONE",
-        "ict": {
-          "bias": "BULLISH",
-          "structure": "RANGE",
-          "event": "BOS_UP",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 20495.0000~20590.0000",
-          "score": 3
-        },
-        "fresh": false,
-        "ageMinutes": 442.5
-      }
-    },
-    {
-      "ticker": "091160.KS",
-      "name": "KODEX 반도체",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.72,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": true,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.2,
-        "ema20": 91766.381747,
-        "ema50": 89292.647753,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.20x; ICT=BULLISH/BOS_UP/NONE",
-        "ict": {
-          "bias": "BULLISH",
-          "structure": "BULLISH_HH_HL",
-          "event": "BOS_UP",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 91345.0000~91735.0000",
-          "score": 5
-        },
-        "fresh": false,
-        "ageMinutes": 442.5
-      }
-    },
-    {
-      "ticker": "139260.KS",
-      "name": "TIGER 200 IT",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.96,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": true,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.2,
-        "ema20": 97495.567865,
-        "ema50": 94578.879871,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.20x; ICT=BULLISH/BOS_UP/NONE",
-        "ict": {
-          "bias": "BULLISH",
-          "structure": "BULLISH_HH_HL",
-          "event": "BOS_UP",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 98945.0000~99385.0000",
-          "score": 5
-        },
-        "fresh": false,
-        "ageMinutes": 442.5
+        "fresh": true,
+        "ageMinutes": 24.8
       }
     },
     {
       "ticker": "381180.KS",
       "name": "TIGER 미국필라델피아반도체나스닥",
       "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.4,
+      "relativeStrengthPercentile": 0.46153846153846156,
       "dailySignalEligible": false,
       "trigger": {
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.0,
+        "volumeRatio": 0.144,
         "volumeThreshold": 1.2,
-        "ema20": 32238.170188,
-        "ema50": 31988.362437,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ema20": 32664.053608,
+        "ema50": 32333.076249,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.14x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
           "bias": "NEUTRAL",
-          "structure": "RANGE",
+          "structure": "BULLISH_HH_HL",
           "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BULLISH 32335.0000~32345.0000",
+          "fvg": "BEARISH 32890.0000~32900.0000",
           "score": 1
         },
-        "fresh": false,
-        "ageMinutes": 442.5
+        "fresh": true,
+        "ageMinutes": 24.8
       }
     },
     {
       "ticker": "390390.KS",
       "name": "KODEX 미국반도체MV",
       "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.36,
+      "relativeStrengthPercentile": 0.38461538461538464,
       "dailySignalEligible": false,
       "trigger": {
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.0,
+        "volumeRatio": 0.063,
         "volumeThreshold": 1.2,
-        "ema20": 40240.409527,
-        "ema50": 40022.253307,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ema20": 40620.17661,
+        "ema50": 40320.433305,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.06x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
           "bias": "NEUTRAL",
-          "structure": "RANGE",
+          "structure": "BULLISH_HH_HL",
           "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BULLISH 40280.0000~40375.0000",
+          "fvg": "BEARISH 40825.0000~40860.0000",
           "score": 1
         },
-        "fresh": false,
-        "ageMinutes": 442.5
+        "fresh": true,
+        "ageMinutes": 24.8
       }
     },
     {
       "ticker": "122630.KS",
       "name": "KODEX 레버리지",
       "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.12,
+      "relativeStrengthPercentile": 0.23076923076923078,
       "dailySignalEligible": false,
       "trigger": {
         "ready": false,
-        "breakout": true,
+        "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.0,
+        "volumeRatio": 0.293,
         "volumeThreshold": 1.2,
-        "ema20": 54502.049063,
-        "ema50": 52344.641375,
-        "lastTimestamp": "2026-11-30T06:00:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.20x; ICT=BULLISH/BOS_UP/NONE",
+        "ema20": 58558.403469,
+        "ema50": 55608.022581,
+        "lastTimestamp": "2026-12-01T03:45:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.29x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
-          "bias": "BULLISH",
+          "bias": "NEUTRAL",
           "structure": "BULLISH_HH_HL",
-          "event": "BOS_UP",
+          "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BULLISH 55415.0000~55950.0000",
-          "score": 5
+          "fvg": "BEARISH 60045.0000~60200.0000",
+          "score": 1
         },
-        "fresh": false,
-        "ageMinutes": 442.5
+        "fresh": true,
+        "ageMinutes": 24.8
       }
     },
     {
       "ticker": "BUG",
       "name": "Global X Cybersecurity ETF",
-      "dailyScore": 86.43,
-      "relativeStrengthPercentile": 0.9885057471264368,
+      "dailyScore": 85.85,
+      "relativeStrengthPercentile": 0.9770114942528736,
       "dailySignalEligible": true,
       "trigger": {
         "ready": false,
@@ -894,27 +922,27 @@
         "reclaim": false,
         "volumeRatio": 0.0,
         "volumeThreshold": 1.35,
-        "ema20": 50.031359,
-        "ema50": 49.382348,
-        "lastTimestamp": "2026-11-30T13:15:11+00:00",
+        "ema20": 50.811,
+        "ema50": 50.669905,
+        "lastTimestamp": "2026-12-01T00:45:00+00:00",
         "reason": "breakout=False; reclaim=False; volume=0.00x/1.35x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
           "bias": "NEUTRAL",
           "structure": "RANGE",
           "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BULLISH 50.0000~50.0916",
-          "score": 1
+          "fvg": "BEARISH 50.6500~50.8600",
+          "score": -1
         },
-        "fresh": true,
-        "ageMinutes": 7.3
+        "fresh": false,
+        "ageMinutes": 204.8
       }
     },
     {
       "ticker": "IBB",
       "name": "iShares Biotechnology ETF",
-      "dailyScore": 84.13,
-      "relativeStrengthPercentile": 0.9425287356321839,
+      "dailyScore": 83.55,
+      "relativeStrengthPercentile": 0.9310344827586207,
       "dailySignalEligible": true,
       "trigger": {
         "ready": false,
@@ -922,27 +950,27 @@
         "reclaim": false,
         "volumeRatio": 0.0,
         "volumeThreshold": 1.35,
-        "ema20": 219.14086,
-        "ema50": 218.045025,
-        "lastTimestamp": "2026-11-30T13:19:24+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.00x/1.35x; ICT=BULLISH/BOS_UP/NONE",
+        "ema20": 220.182058,
+        "ema50": 219.336997,
+        "lastTimestamp": "2026-12-01T00:15:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.35x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
-          "bias": "BULLISH",
-          "structure": "RANGE",
-          "event": "BOS_UP",
+          "bias": "NEUTRAL",
+          "structure": "BULLISH_HH_HL",
+          "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BULLISH 220.0000~220.3700",
-          "score": 3
+          "fvg": "BEARISH 220.4286~220.5000",
+          "score": 1
         },
-        "fresh": true,
-        "ageMinutes": 3.1
+        "fresh": false,
+        "ageMinutes": 234.8
       }
     },
     {
       "ticker": "XLV",
       "name": "State Street Health Care Select Sector SPDR ETF",
-      "dailyScore": 82.4,
-      "relativeStrengthPercentile": 0.9080459770114943,
+      "dailyScore": 81.83,
+      "relativeStrengthPercentile": 0.896551724137931,
       "dailySignalEligible": true,
       "trigger": {
         "ready": false,
@@ -950,48 +978,20 @@
         "reclaim": false,
         "volumeRatio": 0.0,
         "volumeThreshold": 1.35,
-        "ema20": 184.102468,
-        "ema50": 184.031507,
-        "lastTimestamp": "2026-11-30T13:15:00+00:00",
+        "ema20": 183.370827,
+        "ema50": 183.462732,
+        "lastTimestamp": "2026-12-01T00:15:00+00:00",
         "reason": "breakout=False; reclaim=False; volume=0.00x/1.35x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
           "bias": "NEUTRAL",
           "structure": "RANGE",
           "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 183.9600~184.0800",
-          "score": -1
+          "fvg": "BULLISH 183.3500~183.5000",
+          "score": 1
         },
-        "fresh": true,
-        "ageMinutes": 7.5
-      }
-    },
-    {
-      "ticker": "SCHD",
-      "name": "Schwab US Dividend Equity ETF",
-      "dailyScore": 81.25,
-      "relativeStrengthPercentile": 0.8850574712643678,
-      "dailySignalEligible": true,
-      "trigger": {
-        "ready": false,
-        "breakout": false,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.35,
-        "ema20": 35.688463,
-        "ema50": 35.647472,
-        "lastTimestamp": "2026-11-30T13:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.00x/1.35x; ICT=NEUTRAL/NONE/NONE",
-        "ict": {
-          "bias": "NEUTRAL",
-          "structure": "BEARISH_LH_LL",
-          "event": "NONE",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 35.6600~35.6607",
-          "score": -1
-        },
-        "fresh": true,
-        "ageMinutes": 7.5
+        "fresh": false,
+        "ageMinutes": 234.8
       }
     }
   ],
