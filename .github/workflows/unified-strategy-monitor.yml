@@ -57,6 +57,12 @@ jobs:
           repository: shopper12/stock_scanner
           path: stock_scanner
 
+      - name: Set up JDK 17 for Gradle 8.6 and Android
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
