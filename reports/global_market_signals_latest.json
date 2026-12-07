@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAtKst": "2026-12-07T13:41:56.081280+09:00",
+  "generatedAtKst": "2026-12-08T01:25:30.601546+09:00",
   "strategy": "EVIDENCE_WEIGHTED_GLOBAL_TREND_MOMENTUM",
   "monitoringCadence": "GitHub Actions every 15 minutes; Android WorkManager polls every 15 minutes",
   "universe": {
-    "shortlistCount": 425,
+    "shortlistCount": 426,
     "krEtfShortlistCount": 34,
     "dailyMetricsCount": 395,
-    "dailyCandidateCount": 33,
+    "dailyCandidateCount": 34,
     "krEtfDailyCandidateCount": 27,
-    "strictDailyCandidateCount": 6,
+    "strictDailyCandidateCount": 7,
     "krEtfSignalEligibleCount": 0,
-    "intradayEvaluatedCount": 33,
+    "intradayEvaluatedCount": 34,
     "krEtfIntradayEvaluatedCount": 27,
     "signalCount": 4,
     "scannerSignalCount": 0,
@@ -24,7 +24,7 @@
     "panic": true,
     "riskOff": true,
     "equityBelow200Count": 3,
-    "realizedVolatility20Annualized": 0.4194,
+    "realizedVolatility20Annualized": 0.421,
     "reason": "광의 지수 다수가 200일선 아래이고 변동성이 높아 신규 위험자산 롱 차단"
   },
   "signals": [
@@ -157,29 +157,29 @@
     {
       "ticker": "117700.KS",
       "name": "KODEX 건설",
-      "dailyScore": 5.08,
-      "relativeStrengthPercentile": 0.9615384615384616,
+      "dailyScore": 3.15,
+      "relativeStrengthPercentile": 0.9230769230769231,
       "dailySignalEligible": false,
       "trigger": {
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.168,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 6003.976871,
-        "ema50": 5968.62404,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.17x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ema20": 5981.271672,
+        "ema50": 5966.684739,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
           "bias": "NEUTRAL",
           "structure": "RANGE",
           "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 6015.0000~6025.0000",
+          "fvg": "BEARISH 5970.0000~5980.0000",
           "score": -1
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -192,50 +192,22 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.157,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 14802.990787,
-        "ema50": 14802.264976,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.16x/1.20x; ICT=NEUTRAL/BOS_DOWN/NONE",
+        "ema20": 14793.673394,
+        "ema50": 14798.014492,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
           "bias": "NEUTRAL",
           "structure": "RANGE",
-          "event": "BOS_DOWN",
+          "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BULLISH 14810.0000~14820.0000",
-          "score": -1
+          "fvg": "BULLISH 14780.0000~14795.0000",
+          "score": 1
         },
-        "fresh": true,
-        "ageMinutes": 28.2
-      }
-    },
-    {
-      "ticker": "102970.KS",
-      "name": "KODEX 증권",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.3076923076923077,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": false,
-        "reclaim": false,
-        "volumeRatio": 0.404,
-        "volumeThreshold": 1.2,
-        "ema20": 15393.808997,
-        "ema50": 15505.991489,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.40x/1.20x; ICT=NEUTRAL/BOS_DOWN/NONE",
-        "ict": {
-          "bias": "NEUTRAL",
-          "structure": "RANGE",
-          "event": "BOS_DOWN",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 15435.0000~15455.0000",
-          "score": -1
-        },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -248,22 +220,50 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.394,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 4304.458514,
-        "ema50": 4487.523196,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.39x/1.20x; ICT=BULLISH/NONE/SELL_SIDE_SWEEP",
+        "ema20": 4250.142733,
+        "ema50": 4417.280659,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/BOS_DOWN/NONE",
         "ict": {
-          "bias": "BULLISH",
-          "structure": "RANGE",
-          "event": "NONE",
-          "liquidity": "SELL_SIDE_SWEEP",
+          "bias": "BEARISH",
+          "structure": "BEARISH_LH_LL",
+          "event": "BOS_DOWN",
+          "liquidity": "NONE",
           "fvg": "BULLISH 4240.0000~4265.0000",
-          "score": 3
+          "score": -3
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
+      }
+    },
+    {
+      "ticker": "102970.KS",
+      "name": "KODEX 증권",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.3076923076923077,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.0,
+        "volumeThreshold": 1.2,
+        "ema20": 15284.77161,
+        "ema50": 15427.888408,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/BOS_DOWN/NONE",
+        "ict": {
+          "bias": "BEARISH",
+          "structure": "RANGE",
+          "event": "BOS_DOWN",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 15125.0000~15140.0000",
+          "score": -3
+        },
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -276,27 +276,27 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.145,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 35292.43154,
-        "ema50": 35627.637598,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.15x/1.20x; ICT=BEARISH/BOS_DOWN/NONE",
+        "ema20": 35103.493472,
+        "ema50": 35454.988904,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/BOS_DOWN/NONE",
         "ict": {
           "bias": "BEARISH",
-          "structure": "RANGE",
+          "structure": "BEARISH_LH_LL",
           "event": "BOS_DOWN",
           "liquidity": "NONE",
           "fvg": "BEARISH 35097.0000~35115.0000",
-          "score": -3
+          "score": -5
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
-      "ticker": "229200.KS",
-      "name": "KODEX 코스닥150",
+      "ticker": "232080.KS",
+      "name": "TIGER 코스닥150",
       "dailyScore": 0.0,
       "relativeStrengthPercentile": 0.15384615384615385,
       "dailySignalEligible": false,
@@ -304,27 +304,27 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.191,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 11606.155537,
-        "ema50": 11836.23837,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.19x/1.20x; ICT=NEUTRAL/NONE/SELL_SIDE_SWEEP",
+        "ema20": 11770.577316,
+        "ema50": 11984.292094,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/NONE/NONE",
         "ict": {
-          "bias": "NEUTRAL",
-          "structure": "RANGE",
+          "bias": "BEARISH",
+          "structure": "BEARISH_LH_LL",
           "event": "NONE",
-          "liquidity": "SELL_SIDE_SWEEP",
-          "fvg": "BEARISH 11500.0000~11505.0000",
-          "score": 1
+          "liquidity": "NONE",
+          "fvg": "BEARISH 11680.0000~11685.0000",
+          "score": -3
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
-      "ticker": "232080.KS",
-      "name": "TIGER 코스닥150",
+      "ticker": "229200.KS",
+      "name": "KODEX 코스닥150",
       "dailyScore": 0.0,
       "relativeStrengthPercentile": 0.11538461538461539,
       "dailySignalEligible": false,
@@ -332,50 +332,50 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.86,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 11841.297037,
-        "ema50": 12074.490207,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.86x/1.20x; ICT=NEUTRAL/NONE/SELL_SIDE_SWEEP",
+        "ema20": 11535.589724,
+        "ema50": 11746.96366,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/BOS_DOWN/NONE",
         "ict": {
-          "bias": "NEUTRAL",
-          "structure": "RANGE",
-          "event": "NONE",
-          "liquidity": "SELL_SIDE_SWEEP",
-          "fvg": "BEARISH 11730.0000~11740.0000",
-          "score": 1
+          "bias": "BEARISH",
+          "structure": "BEARISH_LH_LL",
+          "event": "BOS_DOWN",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 11430.0000~11450.0000",
+          "score": -5
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
       "ticker": "139260.KS",
       "name": "TIGER 200 IT",
       "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.9230769230769231,
+      "relativeStrengthPercentile": 0.9615384615384616,
       "dailySignalEligible": false,
       "trigger": {
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.826,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 101622.478046,
-        "ema50": 103432.404437,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.83x/1.20x; ICT=NEUTRAL/CHOCH_DOWN/NONE",
+        "ema20": 100907.503833,
+        "ema50": 102655.323908,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/NONE/NONE",
         "ict": {
-          "bias": "NEUTRAL",
-          "structure": "BULLISH_HH_HL",
-          "event": "CHOCH_DOWN",
+          "bias": "BEARISH",
+          "structure": "BEARISH_LH_LL",
+          "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 100730.0000~101000.0000",
-          "score": -1
+          "fvg": "BEARISH 100005.0000~100060.0000",
+          "score": -3
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -388,22 +388,22 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.304,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 91619.481318,
-        "ema50": 94004.732677,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.30x/1.20x; ICT=BEARISH/BOS_DOWN/NONE",
+        "ema20": 90787.825763,
+        "ema50": 93031.747286,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/NONE/NONE",
         "ict": {
           "bias": "BEARISH",
-          "structure": "RANGE",
-          "event": "BOS_DOWN",
+          "structure": "BEARISH_LH_LL",
+          "event": "NONE",
           "liquidity": "NONE",
           "fvg": "BEARISH 90380.0000~90655.0000",
           "score": -3
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -416,22 +416,22 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.318,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 96540.806767,
-        "ema50": 99068.85028,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.32x/1.20x; ICT=BEARISH/BOS_DOWN/NONE",
+        "ema20": 95665.081215,
+        "ema50": 98038.558962,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/NONE/NONE",
         "ict": {
           "bias": "BEARISH",
-          "structure": "RANGE",
-          "event": "BOS_DOWN",
+          "structure": "BEARISH_LH_LL",
+          "event": "NONE",
           "liquidity": "NONE",
           "fvg": "BEARISH 95195.0000~95510.0000",
           "score": -3
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -444,22 +444,22 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.322,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 82533.904649,
-        "ema50": 83626.961981,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.32x/1.20x; ICT=NEUTRAL/CHOCH_DOWN/NONE",
+        "ema20": 82033.379804,
+        "ema50": 83123.838984,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/NONE/NONE",
         "ict": {
-          "bias": "NEUTRAL",
-          "structure": "BULLISH_HH_HL",
-          "event": "CHOCH_DOWN",
+          "bias": "BEARISH",
+          "structure": "BEARISH_LH_LL",
+          "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 82030.0000~82240.0000",
-          "score": -1
+          "fvg": "BEARISH 81875.0000~81915.0000",
+          "score": -3
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -472,22 +472,22 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.427,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 82779.986769,
-        "ema50": 83880.041739,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.43x/1.20x; ICT=NEUTRAL/CHOCH_DOWN/NONE",
+        "ema20": 82286.626777,
+        "ema50": 83378.662881,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/NONE/NONE",
         "ict": {
-          "bias": "NEUTRAL",
-          "structure": "BULLISH_HH_HL",
-          "event": "CHOCH_DOWN",
+          "bias": "BEARISH",
+          "structure": "BEARISH_LH_LL",
+          "event": "NONE",
           "liquidity": "NONE",
           "fvg": "BEARISH 82280.0000~82480.0000",
-          "score": -1
+          "score": -3
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -500,22 +500,22 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.61,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 30035.881476,
-        "ema50": 30435.19926,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.61x/1.20x; ICT=NEUTRAL/CHOCH_DOWN/NONE",
+        "ema20": 29854.946252,
+        "ema50": 30252.201819,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/NONE/NONE",
         "ict": {
-          "bias": "NEUTRAL",
-          "structure": "BULLISH_HH_HL",
-          "event": "CHOCH_DOWN",
+          "bias": "BEARISH",
+          "structure": "BEARISH_LH_LL",
+          "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 29835.0000~29930.0000",
-          "score": -1
+          "fvg": "BEARISH 29805.0000~29820.0000",
+          "score": -3
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -528,22 +528,22 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.339,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 57539.027458,
-        "ema50": 59187.650903,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.34x/1.20x; ICT=NEUTRAL/CHOCH_DOWN/NONE",
+        "ema20": 56828.935353,
+        "ema50": 58449.623088,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/NONE/NONE",
         "ict": {
-          "bias": "NEUTRAL",
-          "structure": "BULLISH_HH_HL",
-          "event": "CHOCH_DOWN",
+          "bias": "BEARISH",
+          "structure": "BEARISH_LH_LL",
+          "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 56820.0000~57095.0000",
-          "score": -1
+          "fvg": "BEARISH 56595.0000~56655.0000",
+          "score": -3
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -556,22 +556,22 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.129,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 21247.63883,
-        "ema50": 21432.351112,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.13x/1.20x; ICT=NEUTRAL/CHOCH_DOWN/NONE",
+        "ema20": 21135.669747,
+        "ema50": 21333.941484,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
           "bias": "NEUTRAL",
-          "structure": "BULLISH_HH_HL",
-          "event": "CHOCH_DOWN",
+          "structure": "BEARISH_LH_LL",
+          "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 21160.0000~21210.0000",
+          "fvg": "BULLISH 21055.0000~21075.0000",
           "score": -1
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -584,12 +584,12 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.283,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 14494.451924,
-        "ema50": 14466.474254,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.28x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ema20": 14505.893889,
+        "ema50": 14479.249538,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
           "bias": "NEUTRAL",
           "structure": "RANGE",
@@ -598,8 +598,8 @@
           "fvg": "BEARISH 14510.0000~14540.0000",
           "score": -1
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -612,22 +612,22 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.068,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 18156.306179,
-        "ema50": 18279.163186,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.07x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ema20": 18097.92101,
+        "ema50": 18220.93375,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
           "bias": "NEUTRAL",
-          "structure": "BULLISH_HH_HL",
+          "structure": "BEARISH_LH_LL",
           "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 18170.0000~18205.0000",
-          "score": 1
+          "fvg": "BULLISH 18050.0000~18085.0000",
+          "score": -1
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -640,50 +640,22 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.047,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 12248.117597,
-        "ema50": 12418.001313,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.05x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ema20": 12186.372391,
+        "ema50": 12347.412938,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/BOS_DOWN/NONE",
         "ict": {
-          "bias": "NEUTRAL",
-          "structure": "RANGE",
-          "event": "NONE",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 12100.0000~12130.0000",
-          "score": 1
-        },
-        "fresh": true,
-        "ageMinutes": 28.2
-      }
-    },
-    {
-      "ticker": "364980.KS",
-      "name": "TIGER 2차전지TOP10",
-      "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.2692307692307692,
-      "dailySignalEligible": false,
-      "trigger": {
-        "ready": false,
-        "breakout": false,
-        "reclaim": false,
-        "volumeRatio": 0.071,
-        "volumeThreshold": 1.2,
-        "ema20": 8484.106714,
-        "ema50": 8588.071389,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.07x/1.20x; ICT=NEUTRAL/BOS_DOWN/NONE",
-        "ict": {
-          "bias": "NEUTRAL",
-          "structure": "RANGE",
+          "bias": "BEARISH",
+          "structure": "BEARISH_LH_LL",
           "event": "BOS_DOWN",
           "liquidity": "NONE",
-          "fvg": "BULLISH 8385.0000~8395.0000",
-          "score": -1
+          "fvg": "BULLISH 12100.0000~12130.0000",
+          "score": -3
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -696,50 +668,50 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.267,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 23359.395412,
-        "ema50": 23541.695103,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.27x/1.20x; ICT=BEARISH/NONE/NONE",
+        "ema20": 23277.923172,
+        "ema50": 23458.767913,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/BOS_DOWN/NONE",
         "ict": {
           "bias": "BEARISH",
-          "structure": "BEARISH_LH_LL",
-          "event": "NONE",
+          "structure": "RANGE",
+          "event": "BOS_DOWN",
           "liquidity": "NONE",
-          "fvg": "BEARISH 23240.0000~23255.0000",
+          "fvg": "BEARISH 23175.0000~23185.0000",
           "score": -3
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
-      "ticker": "133690.KS",
-      "name": "TIGER 미국나스닥100",
+      "ticker": "364980.KS",
+      "name": "TIGER 2차전지TOP10",
       "dailyScore": 0.0,
-      "relativeStrengthPercentile": 0.4230769230769231,
+      "relativeStrengthPercentile": 0.2692307692307692,
       "dailySignalEligible": false,
       "trigger": {
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.196,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 156364.352633,
-        "ema50": 157586.238989,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.20x/1.20x; ICT=BEARISH/NONE/NONE",
+        "ema20": 8447.290686,
+        "ema50": 8545.247721,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/NONE/NONE",
         "ict": {
           "bias": "BEARISH",
           "structure": "BEARISH_LH_LL",
           "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 155560.0000~155680.0000",
+          "fvg": "BEARISH 8430.0000~8450.0000",
           "score": -3
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -752,22 +724,50 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.053,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 31882.415195,
-        "ema50": 32432.228052,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.05x/1.20x; ICT=BEARISH/NONE/NONE",
+        "ema20": 31599.011401,
+        "ema50": 32163.11877,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
-          "bias": "BEARISH",
-          "structure": "BEARISH_LH_LL",
+          "bias": "NEUTRAL",
+          "structure": "RANGE",
           "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 31480.0000~31525.0000",
+          "fvg": "BULLISH 31355.0000~31385.0000",
+          "score": 1
+        },
+        "fresh": false,
+        "ageMinutes": 626.8
+      }
+    },
+    {
+      "ticker": "133690.KS",
+      "name": "TIGER 미국나스닥100",
+      "dailyScore": 0.0,
+      "relativeStrengthPercentile": 0.4230769230769231,
+      "dailySignalEligible": false,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.0,
+        "volumeThreshold": 1.2,
+        "ema20": 155815.752288,
+        "ema50": 157028.771371,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/BOS_DOWN/NONE",
+        "ict": {
+          "bias": "BEARISH",
+          "structure": "RANGE",
+          "event": "BOS_DOWN",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 155130.0000~155220.0000",
           "score": -3
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -780,22 +780,22 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.135,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 21575.818788,
-        "ema50": 21693.035005,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.13x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ema20": 21525.400285,
+        "ema50": 21640.381219,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
           "bias": "NEUTRAL",
           "structure": "RANGE",
           "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 21505.0000~21510.0000",
-          "score": -1
+          "fvg": "BULLISH 21470.0000~21485.0000",
+          "score": 1
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -808,22 +808,22 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.166,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 23798.49553,
-        "ema50": 23928.070247,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.17x/1.20x; ICT=BEARISH/NONE/NONE",
+        "ema20": 23744.765641,
+        "ema50": 23870.851815,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
-          "bias": "BEARISH",
+          "bias": "NEUTRAL",
           "structure": "BEARISH_LH_LL",
           "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 23725.0000~23730.0000",
-          "score": -3
+          "fvg": "BULLISH 23685.0000~23700.0000",
+          "score": -1
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -836,22 +836,22 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.414,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 1248.652388,
-        "ema50": 1233.789276,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.41x/1.20x; ICT=NEUTRAL/CHOCH_UP/NONE",
+        "ema20": 1255.71116,
+        "ema50": 1240.735438,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
           "bias": "NEUTRAL",
-          "structure": "BEARISH_LH_LL",
-          "event": "CHOCH_UP",
+          "structure": "RANGE",
+          "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BULLISH 1253.0000~1255.0000",
+          "fvg": "BULLISH 1257.0000~1258.0000",
           "score": 1
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -864,22 +864,22 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.091,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 39242.942523,
-        "ema50": 39929.977966,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.09x/1.20x; ICT=BEARISH/BOS_DOWN/NONE",
+        "ema20": 38884.313113,
+        "ema50": 39592.477766,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=BEARISH/BOS_DOWN/NONE",
         "ict": {
           "bias": "BEARISH",
-          "structure": "RANGE",
+          "structure": "BEARISH_LH_LL",
           "event": "BOS_DOWN",
           "liquidity": "NONE",
-          "fvg": "BEARISH 38745.0000~38825.0000",
-          "score": -3
+          "fvg": "BEARISH 38485.0000~38565.0000",
+          "score": -5
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
@@ -892,12 +892,12 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.195,
+        "volumeRatio": 0.0,
         "volumeThreshold": 1.2,
-        "ema20": 2701.197028,
-        "ema50": 2654.808849,
-        "lastTimestamp": "2026-12-07T04:15:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.20x/1.20x; ICT=NEUTRAL/NONE/NONE",
+        "ema20": 2716.541018,
+        "ema50": 2673.350186,
+        "lastTimestamp": "2026-12-07T06:00:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.00x/1.20x; ICT=NEUTRAL/NONE/NONE",
         "ict": {
           "bias": "NEUTRAL",
           "structure": "RANGE",
@@ -906,36 +906,64 @@
           "fvg": "BEARISH 2710.0000~2715.0000",
           "score": -1
         },
-        "fresh": true,
-        "ageMinutes": 28.2
+        "fresh": false,
+        "ageMinutes": 626.8
       }
     },
     {
-      "ticker": "IBB",
-      "name": "iShares Biotechnology ETF",
-      "dailyScore": 90.98,
-      "relativeStrengthPercentile": 0.9195402298850575,
+      "ticker": "CIBR",
+      "name": "First Trust NASDAQ Cybersecurity ETF",
+      "dailyScore": 84.13,
+      "relativeStrengthPercentile": 0.9425287356321839,
       "dailySignalEligible": true,
       "trigger": {
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.0,
+        "volumeRatio": 0.84,
         "volumeThreshold": 1.35,
-        "ema20": 228.174891,
-        "ema50": 227.735942,
-        "lastTimestamp": "2026-12-04T22:45:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.00x/1.35x; ICT=NEUTRAL/CHOCH_DOWN/NONE",
+        "ema20": 110.674829,
+        "ema50": 111.215544,
+        "lastTimestamp": "2026-12-07T16:15:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.84x/1.35x; ICT=BEARISH/NONE/NONE",
         "ict": {
-          "bias": "NEUTRAL",
-          "structure": "BULLISH_HH_HL",
-          "event": "CHOCH_DOWN",
+          "bias": "BEARISH",
+          "structure": "BEARISH_LH_LL",
+          "event": "NONE",
           "liquidity": "NONE",
-          "fvg": "BEARISH 227.0600~228.2700",
-          "score": -1
+          "fvg": "BEARISH 108.6900~109.1400",
+          "score": -3
         },
-        "fresh": false,
-        "ageMinutes": 3238.2
+        "fresh": true,
+        "ageMinutes": 11.8
+      }
+    },
+    {
+      "ticker": "IBB",
+      "name": "iShares Biotechnology ETF",
+      "dailyScore": 83.55,
+      "relativeStrengthPercentile": 0.9310344827586207,
+      "dailySignalEligible": true,
+      "trigger": {
+        "ready": false,
+        "breakout": false,
+        "reclaim": false,
+        "volumeRatio": 0.398,
+        "volumeThreshold": 1.35,
+        "ema20": 226.632628,
+        "ema50": 227.228547,
+        "lastTimestamp": "2026-12-07T16:15:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=0.40x/1.35x; ICT=BEARISH/BOS_DOWN/NONE",
+        "ict": {
+          "bias": "BEARISH",
+          "structure": "BEARISH_LH_LL",
+          "event": "BOS_DOWN",
+          "liquidity": "NONE",
+          "fvg": "BEARISH 225.0500~225.1300",
+          "score": -5
+        },
+        "fresh": true,
+        "ageMinutes": 11.8
       }
     },
     {
@@ -948,50 +976,22 @@
         "ready": false,
         "breakout": false,
         "reclaim": false,
-        "volumeRatio": 0.0,
+        "volumeRatio": 2.177,
         "volumeThreshold": 1.35,
-        "ema20": 185.333409,
-        "ema50": 184.855742,
-        "lastTimestamp": "2026-12-05T00:45:00+00:00",
-        "reason": "breakout=False; reclaim=False; volume=0.00x/1.35x; ICT=NEUTRAL/NONE/NONE",
+        "ema20": 185.690266,
+        "ema50": 185.430196,
+        "lastTimestamp": "2026-12-07T16:15:00+00:00",
+        "reason": "breakout=False; reclaim=False; volume=2.18x/1.35x; ICT=BEARISH/BOS_DOWN/NONE",
         "ict": {
-          "bias": "NEUTRAL",
-          "structure": "RANGE",
-          "event": "NONE",
+          "bias": "BEARISH",
+          "structure": "BEARISH_LH_LL",
+          "event": "BOS_DOWN",
           "liquidity": "NONE",
-          "fvg": "BULLISH 185.2600~185.4500",
-          "score": 1
+          "fvg": "BEARISH 186.5400~186.6000",
+          "score": -5
         },
-        "fresh": false,
-        "ageMinutes": 3118.2
-      }
-    },
-    {
-      "ticker": "HDV",
-      "name": "iShares Core High Dividend ETF",
-      "dailyScore": 80.68,
-      "relativeStrengthPercentile": 0.8735632183908046,
-      "dailySignalEligible": true,
-      "trigger": {
-        "ready": false,
-        "breakout": true,
-        "reclaim": false,
-        "volumeRatio": 0.0,
-        "volumeThreshold": 1.35,
-        "ema20": 30.769242,
-        "ema50": 30.73024,
-        "lastTimestamp": "2026-12-05T00:45:00+00:00",
-        "reason": "breakout=True; reclaim=False; volume=0.00x/1.35x; ICT=NEUTRAL/NONE/NONE",
-        "ict": {
-          "bias": "NEUTRAL",
-          "structure": "RANGE",
-          "event": "NONE",
-          "liquidity": "NONE",
-          "fvg": "BULLISH 30.8100~30.8400",
-          "score": 1
-        },
-        "fresh": false,
-        "ageMinutes": 3118.2
+        "fresh": true,
+        "ageMinutes": 11.8
       }
     }
   ],
