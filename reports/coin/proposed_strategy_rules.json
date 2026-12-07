@@ -1,0 +1,90 @@
+{
+  "version": "v7-profit-first-regime-risk-control+auto-20261207-0255",
+  "minimumScore": 82.0,
+  "maxResults": 2,
+  "validForMinutes": 180,
+  "entryBandPct": 0.08,
+  "candidateSelection": {
+    "maxCandleTargets": 70,
+    "topTradeValueCount": 80,
+    "topChangeRateCount": 55,
+    "volumeBuildupCount": 45,
+    "quietAccumulationCount": 12,
+    "medianTradeValueMultiplier": 1.0,
+    "minBuildupChangeRatePct": -2.0,
+    "maxBuildupChangeRatePct": 10.0,
+    "maxQuietAbsChangeRatePct": 1.6
+  },
+  "compressionBreakout": {
+    "enabled": true,
+    "rangeCompressionRatio": 0.65,
+    "maxDistanceTo15mHighPct": 1.4,
+    "minVolumeAcceleration": 1.45,
+    "minFiveMinuteVolumeRatio": 1.4
+  },
+  "sweepReclaim": {
+    "enabled": true,
+    "fiveMinuteLookback": 12,
+    "fifteenMinuteLookback": 10,
+    "requireVolumeAboveAverage": true
+  },
+  "trendPullback": {
+    "enabled": true,
+    "higherTimeframeMaPeriod": 80,
+    "fifteenMinuteMaPeriod": 20,
+    "min15mMaMultiplier": 1.001,
+    "minPriorLowMultiplier": 0.982,
+    "pullbackLookback": 10,
+    "reclaimLookback": 5
+  },
+  "bearDecouplingBounce": {
+    "enabled": false,
+    "btcWeakBelowPct": -2.0,
+    "altStrongAbovePct": 2.5,
+    "maxTradeValueRank": 45,
+    "minFourHourVolumeMultiple": 1.8,
+    "maxPreviousFourHourVolumeMultiple": 3.2,
+    "maxPriceOver240mMa20Pct": 7.0,
+    "maxBearishUpperWickPct": 56.0,
+    "decouplingScoreCap": 24.0,
+    "wickPenalty": 12.0
+  },
+  "prePumpRotation": {
+    "enabled": true,
+    "minChange24hPct": -1.5,
+    "maxChange24hPct": 11.0,
+    "maxChange30mPct": 5.0,
+    "maxChange5mPct": 3.0,
+    "maxTradeValueRank": 55,
+    "maxChangeRank": 55,
+    "minRotation30mPct": 0.45,
+    "minVolumeAcceleration": 1.3,
+    "minFiveMinuteVolumeRatio": 1.28,
+    "minFifteenMinuteVolumeRatio": 1.18,
+    "maxRangePct": 6.0,
+    "minRangePosition": 0.57,
+    "minHighProximityMultiplier": 0.986,
+    "minCloseStairCount": 2
+  },
+  "scoring": {
+    "overheat24hBasePct": 12.0,
+    "overheat24hWeight": 1.5,
+    "overheat30mBasePct": 4.0,
+    "overheat30mWeight": 2.4,
+    "overheat5mBasePct": 2.2,
+    "overheat5mWeight": 6.1,
+    "overheatMax": 38.0,
+    "hardBlockBtc24hBelowPct": -4.5,
+    "hardBlock30mPumpPct": 6.0,
+    "hardBlock5mPumpPct": 3.0,
+    "hardBlockRedUpperWickPct": 58.0
+  },
+  "risk": {
+    "defaultStopMultiplier": 0.989,
+    "minimumRiskPct": 0.38,
+    "minimumExpectedReturnPct": 0.85
+  },
+  "customFlags": {
+    "mode": "profit-first-regime-risk-control"
+  }
+}
