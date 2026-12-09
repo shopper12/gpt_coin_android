@@ -3,22 +3,22 @@
   "source": "gpt_coin_android/tools/run_binance_btc_daily_backtest.py",
   "integrated_from": "shopper12/backtest",
   "selection_metric": "max_net_pnl_with_pf_dd_guards_else_best_available",
-  "generated_at_utc": "2026-12-08T11:05:20.843698+00:00",
+  "generated_at_utc": "2026-12-09T11:46:55.725311+00:00",
   "symbol": "BTCUSDT",
   "market": "futures",
   "interval": "5m",
-  "start": "2026-06-11",
-  "end": "2026-12-08",
+  "start": "2026-06-12",
+  "end": "2026-12-09",
   "lookback_days": 180,
-  "rows_tested": 49824,
+  "rows_tested": 49536,
   "parameter_sets_tested": 6,
-  "accepted": true,
-  "diagnostic_status": "GUARD_ACCEPTED",
+  "accepted": false,
+  "diagnostic_status": "BEST_AVAILABLE_NOT_ACCEPTED",
   "guard": {
     "min_trades": 30,
     "min_profit_factor_exclusive": 1.0,
     "max_drawdown_pct_exclusive": 15.0,
-    "guarded_candidate_count": 3,
+    "guarded_candidate_count": 0,
     "candidate_count_with_trades": 6
   },
   "best_params": {
@@ -41,20 +41,20 @@
     "tp2_r": 2.5,
     "setup_min": 1,
     "psar_exit": false,
-    "csb_min": 0,
+    "csb_min": 3,
     "ci_limit": 55.0,
-    "risk_pct": 1.5
+    "risk_pct": 2.0
   },
   "best_summary": {
-    "trades": 30,
-    "wins": 17,
-    "losses": 13,
-    "net_pnl": -880.2926134417576,
-    "net_pnl_pct": -8.802926134417575,
-    "win_rate_pct": 56.666666666666664,
-    "profit_factor": 1.1519124272646721,
-    "max_drawdown": 1177.0276600596408,
-    "max_drawdown_pct": 11.770276600596407,
-    "score": -880.2926134417576
+    "trades": 25,
+    "wins": 14,
+    "losses": 11,
+    "net_pnl": -854.8970131446804,
+    "net_pnl_pct": -8.548970131446804,
+    "win_rate_pct": 56.00000000000001,
+    "profit_factor": 1.288904367276452,
+    "max_drawdown": 1165.396206054129,
+    "max_drawdown_pct": 11.65396206054129,
+    "score": -854.8970131446804
   }
 }
