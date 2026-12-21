@@ -3,8 +3,8 @@
 - Symbol: `BTCUSDT`
 - Market: `futures`
 - Interval: `5m`
-- Period: `2026-06-23` → `2026-12-20`
-- Rows tested: `46368`
+- Period: `2026-06-24` → `2026-12-21`
+- Rows tested: `46080`
 
 ## Best summary
 
