@@ -3,17 +3,17 @@
 - Symbol: `BTCUSDT`
 - Market: `futures`
 - Interval: `5m`
-- Period: `2026-07-01` → `2026-12-28`
-- Rows tested: `44064`
+- Period: `2026-07-02` → `2026-12-29`
+- Rows tested: `43776`
 
 ## Best summary
 
-- Trades: `24`
-- Net PnL: `-198.98479866833986`
-- Net PnL %: `-1.9898479866833987`
-- Win rate %: `62.5`
-- Profit factor: `1.6465591291219193`
-- Max drawdown %: `9.912157098794214`
+- Trades: `23`
+- Net PnL: `-319.8252098182729`
+- Net PnL %: `-3.198252098182729`
+- Win rate %: `60.86956521739131`
+- Profit factor: `1.5379236303292807`
+- Max drawdown %: `9.789946377292873`
 
 ## Best params
 
@@ -38,7 +38,7 @@
   "tp2_r": 2.5,
   "setup_min": 1,
   "psar_exit": false,
-  "csb_min": 2,
+  "csb_min": 0,
   "ci_limit": 55.0,
   "risk_pct": 1.5
 }
